@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+/build/
+*.zip
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
+
+# Maven (if applicable)
+/target/
+
+# Other
+*.iml
+.project
+.classpath
+.settings/
+tmp/
